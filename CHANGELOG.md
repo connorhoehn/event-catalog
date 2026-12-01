@@ -1,3 +1,7 @@
+## 0.10.9 — 2026-12-01
+
+- Pins move: service-runtime 0.7.3 to 0.8.1 (b4dcec13), message-queue 0.7.0 to 0.7.1 (2e6dba04), distributed-core 0.51.2 to 0.52.0 (db7d7299). No code change; dist unchanged.
+
 ## 0.10.3 — 2026-11-07
 
 - Bump distributed-core to 0.51.1. Regenerated contracts/asyncapi.registry.yaml, whose info.version was stale (0.9.0) against package.json.
